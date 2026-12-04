@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.1.0"
+  },
+  "generated_on": "2026-12-04",
+  "extraction_mode": "text",
+  "total_sources": 1,
+  "sources": [
+    {
+      "filename": "zhouyi.pdf",
+      "sha256": "5554ae2d97850bb8f668068825ab1b00fd11ee6b8896aca4ff32f9515d7b7291",
+      "format": "pdf",
+      "extraction_method": "pypdf"
+    }
+  ]
+}
