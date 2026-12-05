@@ -1,5 +1,11 @@
 # zhouyi-jiegou
 
+**周易结构** — 由《周易》（易经）经传生成的结构化 Agent 技能：把六十四卦与十翼变成一套判断处境、阶段与进退的工具，读完一本书可直接产出结构化笔记。
+
+（仓库名 `zhouyi-jiegou` 为拼音，「结构」二字对应 skill 名；下文为完整英文说明。）
+
+---
+
 An Agent Skill generated from *《周易》（易经）* by 佚名（传统归于伏羲画卦、文王系辞、孔子作十翼） with [book-to-skill](https://github.com/virgiliojr94/book-to-skill).
 
 The skill turns the sixty-four hexagrams, their 卦爻辞, and the 十翼 into a working judgment toolkit: nineteen front-loaded frameworks (吉 as a conditional, 无咎 as the real target, six-line stage positioning, the "物不可以终X" expiry rule, 蛊's three handling tiers, 遯's five exit tiers, 革's change sequence), twelve reusable decision patterns, a 64-hexagram lookup table, a glossary of 71 terms, and a five-layer note template for turning a finished book into structured notes.
