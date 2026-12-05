@@ -4,7 +4,7 @@ An Agent Skill generated from *《周易》（易经）* by 佚名（传统归�
 
 The skill turns the sixty-four hexagrams, their 卦爻辞, and the 十翼 into a working judgment toolkit: nineteen front-loaded frameworks (吉 as a conditional, 无咎 as the real target, six-line stage positioning, the "物不可以终X" expiry rule, 蛊's three handling tiers, 遯's five exit tiers, 革's change sequence), twelve reusable decision patterns, a 64-hexagram lookup table, a glossary of 71 terms, and a five-layer note template for turning a finished book into structured notes.
 
-All content is synthesized summary, commentary, and restructuring — **not** the book text. No chapter of the source is reproduced verbatim.
+All content is synthesized summary, commentary, and restructuring. Original wording appears only as short citation anchors (a phrase or a line); no chapter or section of the source is reproduced in full.
 
 ## Install
 
