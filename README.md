@@ -9,13 +9,13 @@ All content is synthesized summary, commentary, and restructuring — **not** th
 ## Install
 
 ```
-npx skills add https://github.com/<owner>/zhouyi-jiegou --skill zhouyi-jiegou
+npx skills add https://github.com/s21sss/zhouyi-jiegou --skill zhouyi-jiegou
 ```
 
 Or clone into any Agent Skills root:
 
 ```
-git clone https://github.com/<owner>/zhouyi-jiegou ~/.agents/skills/zhouyi-jiegou
+git clone https://github.com/s21sss/zhouyi-jiegou ~/.agents/skills/zhouyi-jiegou
 ```
 
 ## Contents
